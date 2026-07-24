@@ -1,0 +1,14 @@
+
+> younes-platform@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+- Environments: .env.local
+✓ Ready in 612ms
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+
+○ Compiling / ...
+ GET / 200 in 14.2s (next.js: 5.8s, proxy.ts: 174ms, application-code: 8.2s)
+ GET /activities 200 in 4.4s (next.js: 812ms, proxy.ts: 27ms, application-code: 3.5s)
